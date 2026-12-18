@@ -1,0 +1,19 @@
+# 仮想環境
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# ビルド
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
